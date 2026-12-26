@@ -1,3 +1,6 @@
+Please don't use this to store your passwords lol.
+This was an experiment, and I am not educated in cyber-security.
+
 # PassSync
  A password manager that allows synchronization over Bluetooth.
 
